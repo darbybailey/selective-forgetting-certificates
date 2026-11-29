@@ -1,5 +1,7 @@
 # Maximum-Complexity Experimental Push
 
+> **Note (November 2026).** This is a development summary. The programs and output records for the scaling runs and for barriers 1–4 below are not in this repository or in `Safe_Forgetting_Research_and_Replay.zip`, so the paper does not rely on them. The largest replayed run of the connected residual actor has 11,645 vertices (`code/verify.py --prior`). Barrier 1 follows from the closure characterization in the three-actor archive; the arity-8 testing claim is not reproduced.
+
 ## Generator scaling (executed)
 
 The connected residual actor was run on progressively larger bases:

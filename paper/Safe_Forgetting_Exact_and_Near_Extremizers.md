@@ -12,6 +12,8 @@ If every satisfiable input is promised a flat within O(log V) dimensions of the 
 
 Under the Exponential Time Hypothesis, any efficiently testable allowance growing asymptotically faster than log V precludes a polynomial-time algorithm for that promise problem.
 
+*Note (November 2026):* the unconditional content of this statement is that such a polynomial-time algorithm would give a subexponential-time algorithm for sparse 3-SAT. Two October 2026 preprints (OpenAI; Claude, Anthropic) claim the Exponential Time Hypothesis is false; if either is correct, the statement rules nothing out. See Theorem 5.2 of `Selective_Forgetting_Certificates.md`.
+
 ## Relation to Residual Exclusion
 
 A polynomial-time exclusion on every batch of independent SAT branches remains open. The same actor works on the high-dimension subclass identified above.
