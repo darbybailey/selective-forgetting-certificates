@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the Zenodo working paper in preferred-citation. The Residual Exclusion Problem remains open."
-title: "Selective Forgetting Certificates: Exact Recognition of Maximum Affine Flats in Linear Four-Matching Systems"
+title: "Selective Forgetting Certificates: Exact Recognition of Affine Flats Attaining the 5V/12 Bound in Linear Four-Matching Systems"
 version: "1.0"
 date-released: "2026-11-23"
 license: MIT
@@ -19,7 +19,7 @@ url: "https://zenodo.org/records/24490104"
 commit: "1f5d5be2044f027cc0ca17d4d94ba71054211fbf"
 preferred-citation:
   type: report
-  title: "Selective Forgetting Certificates: Exact Recognition of Maximum Affine Flats in Linear Four-Matching Systems"
+  title: "Selective Forgetting Certificates: Exact Recognition of Affine Flats Attaining the 5V/12 Bound in Linear Four-Matching Systems"
   authors:
     - family-names: McDonough
       given-names: Darby Bailey

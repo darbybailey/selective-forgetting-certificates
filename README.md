@@ -1,6 +1,6 @@
 # Selective Forgetting Certificates
 
-Exact recognition of maximum affine flats in linear four-matching systems, and logarithmic search under a near-extremal promise.
+Exact recognition of affine flats attaining the 5V/12 bound in linear four-matching systems, and logarithmic search under a near-extremal promise.
 
 ## Main results
 
@@ -8,20 +8,20 @@ Exact recognition of maximum affine flats in linear four-matching systems, and l
    Deterministic polynomial-time algorithm that decides exact attainment, constructs an extremal flat when one exists, and counts the distinct extremal flats. Equality is literal. Verified on the 300-point extremizer (one flat of dimension 125) and the 48-point cube (three flats of dimension 20).
 
 2. **Logarithmic search under a near-extremal promise**  
-   If every satisfiable input is promised a flat within O(log V) of the universal bound 5V/12, a deterministic polynomial-time algorithm recovers a valid coloring by extracting small autarkies and searching a residual of size O(k). Under ETH the guarantee cannot extend to every efficiently testable super-logarithmic allowance.
+   If every satisfiable input is promised a flat within O(log V) of the universal bound 5V/12, a deterministic polynomial-time algorithm recovers a valid coloring by extracting small autarkies and searching a residual of size O(k). A polynomial guarantee for any efficiently testable super-logarithmic allowance would give a subexponential-time algorithm for sparse 3-SAT. That is ruled out if the Exponential Time Hypothesis holds; two October 2026 preprints claim it does not, and if either is correct the converse rules nothing out. Whether the guarantee extends beyond O(log V) is open.
 
 3. **Residual-certificate protocols**  
-   Constant-round residual-name exchange excludes the three-way pattern “B and C but not A” on the explicit overlapping family and scales past 34k vertices. Independent residuals admit zero exclusions.
+   Constant-round residual-name exchange excludes the three-way pattern “B and C but not A” on the explicit overlapping family, including the connected 11,645-vertex instances replayed by `code/verify.py --prior`. Independent residuals admit zero exclusions.
 
 ## Open problem
 
-The Residual Exclusion Problem (one false nonempty pattern on every colorable seven-source compiler input) remains open. A polynomial-time solution would imply P = NP.
+The Residual Exclusion Problem (one false nonempty pattern on every colorable seven-source compiler input) remains open. It has a deterministic polynomial-time solution if and only if P = NP.
 
 ## Contents
 
-- `paper/SELECTIVE_FORGETTING_CERTIFICATES.md` — full working paper
+- `paper/Selective_Forgetting_Certificates.md` — markdown source of the Zenodo working paper (corrected file, November 2026)
 - `paper/Safe_Forgetting_Exact_and_Near_Extremizers.md` — detailed recognition and search note
-- `results/` — scaling runs and recognition summaries
+- `results/` — development summaries; the larger scaling runs and barriers listed in `results/MAXIMUM_COMPLEXITY_PUSH.md` have no programs or output records in this repository and are not claimed by the paper
 - [Verification package](code/README.md) — Python implementations, proofs, recorded results, and both prior replay archives
 
 ## Reproduce the results
@@ -57,7 +57,7 @@ Paper and documentation are [CC BY 4.0](https://creativecommons.org/licenses/by/
 ```bibtex
 @misc{mcdonough2026selective,
   author       = {McDonough, Darby Bailey},
-  title        = {Selective Forgetting Certificates: Exact Recognition of Maximum Affine Flats in Linear Four-Matching Systems},
+  title        = {Selective Forgetting Certificates: Exact Recognition of Affine Flats Attaining the 5V/12 Bound in Linear Four-Matching Systems},
   year         = {2026},
   month        = nov,
   publisher    = {Zenodo},
